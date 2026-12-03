@@ -55,7 +55,7 @@ class Panel(ScreenPanel):
                         "options": [
                             {"name": _("Disabled") + " " + _("(default)"), "value": "Disabled"},
                             {"name": _("Pause Print"), "value": "Pause Print"},
-                            {"name": _("Emergency Stop"), "value": "Emergency Stop"},
+                            {"name": _("Cancel Print"), "value": "Cancel Print"},
                         ],
                     }
                 }
